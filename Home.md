@@ -1,4 +1,4 @@
-Raspberry Pi Collections
+# Raspberry Pi Collections
 
 ![Raspberry Pi](https://github.com/pinei/raspberry-collections/blob/master/images/Raspberry_Pi_Vector_Illustration.png?raw=true)
 
@@ -12,9 +12,7 @@ Desde então várias versões foram lançadas mantendo a mesma base de preço. A
 
 O baixo custo justificaria produzir clusters de Raspberries para execução de softwares de alto desempenho. O maior que se tem notícia é o supercomputador 1,024-Pi Cluster da Oracle, montado com 1,060 deles na versão 3b, usando principalmente como protótipo para o Oracle Linux for ARM e para chamar a atenção dos desenvolvedores na *Oracle Code One 2019*.
 
-Esse tipo de supercomputador serve não só a execução de softwares de alto-desempenho, mas também a pesquisas de topologia de rede e simulação de redes de sensores em larga escala.
-
-![Oracle 1024-Pi](https://github.com/pinei/raspberry-collections/blob/master/images/Oracle_1024_Pi.png?raw=true)
+![Oracle 1024-Pi](https://github.com/pinei/raspberry-collections/blob/master/images/Oracle_1024_Pi.jpg?raw=true)
 
 [Why Oracle Engineers Love Raspberry Pi Projects](https://www.forbes.com/sites/oracle/2020/02/12/why-oracle-engineers-love-raspberry-pi-projects/#3ab564fc5dd6)
 
